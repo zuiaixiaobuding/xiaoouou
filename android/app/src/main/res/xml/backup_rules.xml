@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    Android 11 及以下的自动备份规则。
+    数据库与设置纳入备份；媒体文件体积大，交由应用内「导出数据备份」显式处理。
+-->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="sharedpref" path="." />
+</full-backup-content>

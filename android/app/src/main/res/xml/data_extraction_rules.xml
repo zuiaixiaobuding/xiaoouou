@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    Android 12 及以上的备份/迁移规则。
+    数据库与 DataStore 设置纳入备份，换机可自动恢复。
+    媒体文件（照片/视频/录音）体积大，走系统云备份易超配额，
+    因此不在白名单内，改由应用内「导出数据备份」显式处理。
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+        <include domain="file" path="." />
+        <include domain="external" path="." />
+    </device-transfer>
+</data-extraction-rules>

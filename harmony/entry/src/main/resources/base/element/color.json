@@ -1,0 +1,11 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#FFF7F2" },
+    { "name": "brand", "value": "#E8829B" },
+    { "name": "brand_dark", "value": "#C9647C" },
+    { "name": "page_bg", "value": "#FFF7F2" },
+    { "name": "card_bg", "value": "#FFFFFF" },
+    { "name": "text_primary", "value": "#3A2B2F" },
+    { "name": "text_secondary", "value": "#8A7378" }
+  ]
+}

@@ -1,0 +1,32 @@
+# build
+build/
+.gradle/
+.kotlin/
+.idea/
+.cxx/
+*.iml
+local.properties
+
+# 签名与产物
+*.jks
+*.keystore
+*.apk
+*.aab
+*.hap
+*.hsp
+
+# 截图/日志（源码仓库不放调试截图）
+*.log
+*.hprof
+captures/
+
+# ohpm / 鸿蒙
+oh_modules/
+node_modules/
+.hvigor/
+harmony/entry/build/
+harmony/build/
+
+# 系统
+.DS_Store
+Thumbs.db

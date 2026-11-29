@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "小欧欧主模块" },
+    { "name": "EntryAbility_desc", "value": "0-3 岁育儿记录" },
+    { "name": "EntryAbility_label", "value": "小欧欧" },
+    { "name": "perm_media_reason", "value": "用于保存和查看宝宝照片、视频" }
+  ]
+}

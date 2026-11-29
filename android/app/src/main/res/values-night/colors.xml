@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        深色模式下的窗口底色。
+        系统在创建窗口的瞬间就会绘制 windowBackground，
+        如果这里还是浅色，夜里冷启动会闪一下白，非常刺眼。
+        这张 night 限定资源会在系统深色模式下自动生效。
+    -->
+    <color name="splash_bg">#FF221B1F</color>
+</resources>
